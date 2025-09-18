@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/submit-form" method="post">
+        <label for="Nombre">Nombre Completo</label>
+        <input type="text" id="Nombre" placeholder="Ingresa tu nombre" required/>
+        <br><br>
+
+        <label for="Contraseña">Contraseña</label>
+        <input type="password" id="Contraseña" placeholder="contraseña" minlength="8" maxlength="16" />
+        <br><br>
+        <label for="Correo">Correo Electronico</label>
+        <input type="email"  id="Correo" placeholder="ingrese el correo" required>
+        <br><br>
+        <label for="Edad">Edad</label>
+        <input type="number"  id="Edad" min="18" max="99"  required/>
+        <br><br>
+        <input type="submit">
+    </form>
+</body>
+</html>
